@@ -855,7 +855,7 @@ function HoldingEditModal({ fund, holding, onClose, onSave }) {
       >
         <div className="title" style={{ marginBottom: 20, justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <SettingsIc on width="20" height="20" />
+            <SettingsIcon width="20" height="20" />
             <span>设置持仓</span>
           </div>
           <button className="icon-button" onClick={onClose} style={{ border: 'none', background: 'transparent' }}>
@@ -871,7 +871,7 @@ function HoldingEditModal({ fund, holding, onClose, onSave }) {
         <form onSubmit={handleSubmit}>
           <div className="form-group" style={{ marginBottom: 12 }}>
             <label className="muted" style={{ display: 'block', marginBottom: 8, fontSize: '14px' }}>
-              {"\u6301\u4ED3\u91D1\u989D (\u00A5)"}
+              {"持仓金额 (¥)"}
             </label>
             <input
               type="number"
@@ -879,18 +879,18 @@ function HoldingEditModal({ fund, holding, onClose, onSave }) {
               className="input"
               value={amount}
               onChange={(e) => setAmount(e.target.value)}
-              placeholder="\u8BF7\u8F93\u5165\u6301\u4ED3\u91D1\u989D"
+              placeholder="请输入持仓金额"
               style={{ width: '100%' }}
               autoFocus
             />
             <div className="muted" style={{ fontSize: '12px', marginTop: 6 }}>
-              {"\u586B\u5199\u540E\u5C06\u6309\u5F53\u65E5\u6DA8\u8DCC\u5E45\u8BA1\u7B97\u76C8\u4E8F"}
+              {"填写后将按当日涨跌幅计算盈亏"}
             </div>
           </div>
 
           <div className="form-group" style={{ marginBottom: 16 }}>
             <label className="muted" style={{ display: 'block', marginBottom: 8, fontSize: '14px' }}>
-              {"\u6301\u6709\u4EFD\u989D\uFF08\u53EF\u9009\uFF09"}
+              {"持有份额（可选）"}
             </label>
             <input
               type="number"
@@ -898,14 +898,14 @@ function HoldingEditModal({ fund, holding, onClose, onSave }) {
               className="input"
               value={share}
               onChange={(e) => setShare(e.target.value)}
-              placeholder="\u8BF7\u8F93\u5165\u6301\u6709\u4EFD\u989D\uFF08\u53EF\u9009\uFF09"
+              placeholder="请输入持有份额（可选）"
               style={{ width: '100%' }}
             />
           </div>
 
           <div className="form-group" style={{ marginBottom: 24 }}>
             <label className="muted" style={{ display: 'block', marginBottom: 8, fontSize: '14px' }}>
-              {"\u6301\u4ED3\u6210\u672C\u4EF7\uFF08\u53EF\u9009\uFF09"}
+              {"持仓成本价（可选）"}
             </label>
             <input
               type="number"
@@ -913,7 +913,7 @@ function HoldingEditModal({ fund, holding, onClose, onSave }) {
               className="input"
               value={cost}
               onChange={(e) => setCost(e.target.value)}
-              placeholder="\u8BF7\u8F93\u5165\u6301\u4ED3\u6210\u672C\u4EF7\uFF08\u53EF\u9009\uFF09"
+              placeholder="请输入持仓成本价（可选）"
               style={{ width: '100%' }}
             />
           </div>
